@@ -1,0 +1,28 @@
+{
+  "context_limit": 1048576,
+  "input_tokens": 1036056,
+  "context_utilization_percent": 98.81,
+  "wall_time_seconds": 2335.37,
+  "expected_identifiers": [
+    "AX-72941",
+    "BK-58316",
+    "GM-94627"
+  ],
+  "answer": "\nAX-72941, BK-58316, GM-94627.\nAX-72941, BK-58316, GM-94627.\nAX-72941, BK-58316, GM-94627.\nAX-72941, BK-58316, GM-94627.\nAX-72941, BK-58316, GM-94627.\nAX-",
+  "recall": 3,
+  "recall_total": 3,
+  "truncated": false,
+  "timings": {
+    "cache_n": 0,
+    "prompt_n": 1036056,
+    "prompt_ms": 2330703.03,
+    "prompt_per_token_ms": 2.2495917498668025,
+    "prompt_per_second": 444.52510108076706,
+    "predicted_n": 128,
+    "predicted_ms": 3677.769,
+    "predicted_per_token_ms": 28.958811023622044,
+    "predicted_per_second": 34.53180447167835,
+    "draft_n": 110,
+    "draft_n_accepted": 99
+  }
+}

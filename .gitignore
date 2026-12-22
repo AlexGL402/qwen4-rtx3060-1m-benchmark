@@ -1,0 +1,9 @@
+*.gguf
+*.safetensors
+*.log
+.env
+.env.*
+*.pem
+*.key
+__pycache__/
+1024k-reproduction.json

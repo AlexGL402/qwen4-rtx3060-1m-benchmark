@@ -1,0 +1,7 @@
+context,context_limit,input_tokens,prefill_tps,decode_tps,total_seconds,source
+32K,32768,28010,699.57,57.65,44.51,recorded_terminal_output
+64K,65536,61610,678.13,39.34,97.39,recorded_terminal_output
+128K,131072,126010,619.69,49.38,208.64,recorded_terminal_output
+256K,262144,252010,572.46,36.64,447.45,recorded_terminal_output
+512K,524288,504010,517.76,44.41,979.70,recorded_terminal_output
+1024K,1048576,1036056,444.53,34.53,2335.37,raw_json
